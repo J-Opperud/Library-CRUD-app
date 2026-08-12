@@ -1,0 +1,31 @@
+
+
+
+RELATIONSHIPS
+========================================
+
+AUTHORS database entity
+  
+BOOK_AUTHORS the actual writer
+   
+BOOKS the books they wrote
+
+
+Author.books  <──────────>  Book.authors
+    │                           │
+    └────── book_authors ───────┘
+
+
+BOOKS
+   |
+   | one
+   |
+   | many
+   v
+CHECKOUTS
+   ^
+   | many
+   |
+   | one
+   |
+MEMBERS
